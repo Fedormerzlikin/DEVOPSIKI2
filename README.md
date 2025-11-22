@@ -32,7 +32,3 @@
 <img width="1898" height="914" alt="image" src="https://github.com/user-attachments/assets/071d0868-1bd4-459e-ae52-c5c3ce5de249" />
 
 
-5. Внесите изменения в репозиторий и выполните коммит в ветку `master`.
-6. Убедитесь, что GitHub webhook корректно сработал, и Jenkins автоматически запустил повторную сборку.
-
-***
